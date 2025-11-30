@@ -13,7 +13,7 @@ int main() {
     client(devFactory);
     std::cout << "--------------------------------\n" << std::endl;
 
-    std::cout << "AMBIENTE DE PRODUÇÃO:" << std::endl;
+    std::cout << "AMBIENTE DE PRODUCAO:" << std::endl;
     ProductionServerFactory prodFactory;
     client(prodFactory);
     

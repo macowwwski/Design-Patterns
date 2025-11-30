@@ -16,13 +16,13 @@ public:
     void databaseOperation() const {
         std::unique_ptr<DatabaseConnection> conn = this->createConnection(); 
 
-        std::cout << "--- Fluxo de Aplicação Iniciado ---" << std::endl;
+        std::cout << "--- Fluxo de Aplicacao Iniciado ---" << std::endl;
         conn->connect();
         
         conn->executeQuery("SELECT * FROM products WHERE stock < 10");
         conn->executeQuery("INSERT INTO orders (...) VALUES (...)");
         
-        std::cout << "Fluxo de trabalho de persistência concluído." << std::endl;
+        std::cout << "Fluxo de trabalho de persistencia concluido." << std::endl;
     }
 };
 
