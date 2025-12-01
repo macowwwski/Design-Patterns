@@ -27,7 +27,7 @@ O código de exemplo foi implementado em C++, com auxílio da ferramenta LLM _Ge
 
 
 **Para testar o código:** 
-+ Compilar: `g++ clientMain.cpp ARPHandlers.cpp -o arp_resolver -std=c++17 `
++ Compilar: ` g++ clientMain.cpp ARPHandlers.cpp -o arp_resolver -std=c++17 `
 + Rodar executável: ` ./arp_resolver `
 
 
